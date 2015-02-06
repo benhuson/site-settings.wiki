@@ -33,6 +33,7 @@ In your theme's functions.php file (or as a new file in the [MU plugins](http://
 1. Add a copyright field to the Site Settings admin page.
 2. Create a Contact section on the page with fields for email, phone and address.
 
+```
 	<?php
 
 	function my_site_settings_register() {
@@ -58,6 +59,7 @@ In your theme's functions.php file (or as a new file in the [MU plugins](http://
 	add_action( 'site_settings_register', 'my_site_settings_register' );
 	
 	?>
+```
 
 Then, to use the phone number in your template:
 
