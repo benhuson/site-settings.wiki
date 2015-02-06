@@ -3,7 +3,7 @@ Documentation for the Site Settings plugin:
 * How to add settings to the admin page.
 * How to get site settings in template files.
 
-== API ==
+### API
 
 * `Site_Settings::get( $option )` _Get a setting._
 * `Site_Settings::get_options()` _Get all settings._
