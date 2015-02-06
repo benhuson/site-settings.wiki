@@ -6,9 +6,9 @@ Storing these settings in the admin is preferable to hardcoding them into your t
 
 ### Documentation
 
-* How to add settings to the admin page.
-* Types of settings field.
-* How to use site settings in template files.
+* How to add settings to the admin page. _(coming soon)_
+* Types of settings field. _(coming soon)_
+* How to use site settings in template files. _(coming soon)_
 
 ### API
 
