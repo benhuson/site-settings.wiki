@@ -25,3 +25,40 @@ _Get all settings._
 _Add an admin section._
 * `Site_Settings_Admin_Screen::add_field( $name, $title, $args )`  
 _Add an admin field._
+
+### Example Usage
+
+In your theme's functions.php file (or as a new file in the [MU plugins](http://codex.wordpress.org/Must_Use_Plugins) folder) add the following PHP code to:
+
+1. Add a copyright field to the Site Settings admin page.
+2. Create a Contact section on the page with fields for email, phone and address.
+
+	<?php
+
+	function my_site_settings_register() {
+
+		// Main Settings
+		Site_Settings_Admin_Screen::add_field( 'copyright', __( 'Copyright' ) );
+
+		// Contact Details
+		Site_Settings_Admin_Screen::add_section( 'contact', __( 'Contact Details' ) );
+		Site_Settings_Admin_Screen::add_field( 'email', __( 'Email' ), array(
+			'section' => 'contact'
+		) );
+		Site_Settings_Admin_Screen::add_field( 'phone_number', __( 'Phone Number' ), array(
+			'section' => 'contact'
+		) );
+		Site_Settings_Admin_Screen::add_field( 'address', __( 'Address' ), array(
+			'section' => 'contact',
+			'input'   => 'textarea',
+			'rows'    => 5
+		) );
+
+	}
+	add_action( 'site_settings_register', 'my_site_settings_register' );
+	
+	?>
+
+Then, to use the phone number in your template:
+
+	<?php echo Site_Settings::get( 'phone_number' ); ?>
