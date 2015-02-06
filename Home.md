@@ -34,7 +34,6 @@ In your theme's functions.php file (or as a new file in the [MU plugins](http://
 2. Create a Contact section on the page with fields for email, phone and address.
 
 ```
-
 <?php
 
 function my_site_settings_register() {
