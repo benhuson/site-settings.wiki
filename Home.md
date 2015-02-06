@@ -34,33 +34,36 @@ In your theme's functions.php file (or as a new file in the [MU plugins](http://
 2. Create a Contact section on the page with fields for email, phone and address.
 
 ```
-	<?php
 
-	function my_site_settings_register() {
+<?php
 
-		// Main Settings
-		Site_Settings_Admin_Screen::add_field( 'copyright', __( 'Copyright' ) );
+function my_site_settings_register() {
 
-		// Contact Details
-		Site_Settings_Admin_Screen::add_section( 'contact', __( 'Contact Details' ) );
-		Site_Settings_Admin_Screen::add_field( 'email', __( 'Email' ), array(
-			'section' => 'contact'
-		) );
-		Site_Settings_Admin_Screen::add_field( 'phone_number', __( 'Phone Number' ), array(
-			'section' => 'contact'
-		) );
-		Site_Settings_Admin_Screen::add_field( 'address', __( 'Address' ), array(
-			'section' => 'contact',
-			'input'   => 'textarea',
-			'rows'    => 5
-		) );
+	// Main Settings
+	Site_Settings_Admin_Screen::add_field( 'copyright', __( 'Copyright' ) );
 
-	}
-	add_action( 'site_settings_register', 'my_site_settings_register' );
-	
-	?>
+	// Contact Details
+	Site_Settings_Admin_Screen::add_section( 'contact', __( 'Contact Details' ) );
+	Site_Settings_Admin_Screen::add_field( 'email', __( 'Email' ), array(
+		'section' => 'contact'
+	) );
+	Site_Settings_Admin_Screen::add_field( 'phone_number', __( 'Phone Number' ), array(
+		'section' => 'contact'
+	) );
+	Site_Settings_Admin_Screen::add_field( 'address', __( 'Address' ), array(
+		'section' => 'contact',
+		'input'   => 'textarea',
+		'rows'    => 5
+	) );
+
+}
+add_action( 'site_settings_register', 'my_site_settings_register' );
+
+?>
 ```
 
 Then, to use the phone number in your template:
 
-	<?php echo Site_Settings::get( 'phone_number' ); ?>
+```
+<?php echo Site_Settings::get( 'phone_number' ); ?>
+```
