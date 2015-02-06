@@ -10,6 +10,11 @@ Storing these settings in the admin is preferable to hardcoding them into your t
 * Types of settings field. _(coming soon)_
 * How to use site settings in template files. _(coming soon)_
 
+### Actions
+
+* `site_settings_register`  
+_Hook on to this action to register admin sections and fields using the API functions._
+
 ### API
 
 * `Site_Settings::get( $option )`  
