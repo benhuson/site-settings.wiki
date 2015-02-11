@@ -6,8 +6,9 @@ Storing these settings in the admin is preferable to hardcoding them into your t
 
 ### Form Field Types
 
-By default, any field you add will be a standard text input field.  
-Currently text area fields are also supported via the `input` parameter - see the address example below.
+By default, any field you add will be a standard text input field.
+
+Currently textarea fields are also supported via the `input` parameter - see the address example below.
 
 ### Example Usage
 
