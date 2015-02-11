@@ -10,6 +10,27 @@ By default, any field you add will be a standard text input field.
 
 Currently textarea fields are also supported via the `input` parameter - see the address example below.
 
+Select menus are supported and can also be used for displaying a list of posts or taxonomy terms.
+
+```
+Site_Settings_Admin_Screen::add_field( 'my_select', __( 'Select' ), array(
+	'input' => 'select',
+	'data'  => array(
+		'item_one'   => 'Item One',
+		'item_two'   => 'Item Two',
+		'item_three' => 'Item Three'
+	)
+) );
+Site_Settings_Admin_Screen::add_field( 'my_page', __( 'Page' ), array(
+	'input'     => 'select',
+	'post_type' => 'page'
+) );
+Site_Settings_Admin_Screen::add_field( 'my_category', __( 'Category' ), array(
+	'input'    => 'select',
+	'taxonomy' => 'category'
+) );
+```
+
 ### Example Usage
 
 In your theme's functions.php file (or as a new file in the [MU plugins](http://codex.wordpress.org/Must_Use_Plugins) folder) add the following PHP code to:
