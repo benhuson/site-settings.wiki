@@ -4,6 +4,11 @@ It can also be used for storing data which you may need to reference such as the
 
 Storing these settings in the admin is preferable to hardcoding them into your templates so they can be updated easily.
 
+### Form Field Types
+
+By default, any field you add will be a standard text input field.  
+Currently text area fields are also supported via the `input` parameter - see the address example below.
+
 ### Example Usage
 
 In your theme's functions.php file (or as a new file in the [MU plugins](http://codex.wordpress.org/Must_Use_Plugins) folder) add the following PHP code to:
