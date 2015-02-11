@@ -13,6 +13,9 @@ Currently textarea fields are also supported via the `input` parameter - see the
 Select menus are supported and can also be used for displaying a list of posts or taxonomy terms.
 
 ```
+<?php
+
+// Basic Select
 Site_Settings_Admin_Screen::add_field( 'my_select', __( 'Select' ), array(
 	'input' => 'select',
 	'data'  => array(
@@ -21,14 +24,20 @@ Site_Settings_Admin_Screen::add_field( 'my_select', __( 'Select' ), array(
 		'item_three' => 'Item Three'
 	)
 ) );
+
+// Page Select
 Site_Settings_Admin_Screen::add_field( 'my_page', __( 'Page' ), array(
 	'input'     => 'select',
 	'post_type' => 'page'
 ) );
+
+// Category Select
 Site_Settings_Admin_Screen::add_field( 'my_category', __( 'Category' ), array(
 	'input'    => 'select',
 	'taxonomy' => 'category'
 ) );
+
+?>
 ```
 
 ### Example Usage
