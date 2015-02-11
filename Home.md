@@ -4,28 +4,6 @@ It can also be used for storing data which you may need to reference such as the
 
 Storing these settings in the admin is preferable to hardcoding them into your templates so they can be updated easily.
 
-### Documentation
-
-* How to add settings to the admin page. _(coming soon)_
-* Types of settings field. _(coming soon)_
-* How to use site settings in template files. _(coming soon)_
-
-### Actions
-
-* `site_settings_register`  
-_Hook on to this action to register admin sections and fields using the API functions._
-
-### API
-
-* `Site_Settings::get( $option )`  
-_Get a setting._
-* `Site_Settings::get_options()`  
-_Get all settings._
-* `Site_Settings_Admin_Screen::add_section( $section, $title )`  
-_Add an admin section._
-* `Site_Settings_Admin_Screen::add_field( $name, $title, $args )`  
-_Add an admin field._
-
 ### Example Usage
 
 In your theme's functions.php file (or as a new file in the [MU plugins](http://codex.wordpress.org/Must_Use_Plugins) folder) add the following PHP code to:
@@ -66,3 +44,19 @@ Then, to use the phone number in your template:
 ```
 <?php echo Site_Settings::get( 'phone_number' ); ?>
 ```
+
+### API
+
+* `Site_Settings::get( $option )`  
+_Get a setting._
+* `Site_Settings::get_options()`  
+_Get all settings._
+* `Site_Settings_Admin_Screen::add_section( $section, $title )`  
+_Add an admin section._
+* `Site_Settings_Admin_Screen::add_field( $name, $title, $args )`  
+_Add an admin field._
+
+### Actions
+
+* `site_settings_register`  
+_Hook on to this action to register admin sections and fields using the API functions._
